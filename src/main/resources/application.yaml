@@ -11,6 +11,11 @@ spring:
         chat:
           model: gemini-3.6-flash
           temperature: 0.7
+    chat:
+      memory:
+        repository:
+          jdbc:
+            initialize-schema: ALWAYS
 
 #  DB config
   datasource:
