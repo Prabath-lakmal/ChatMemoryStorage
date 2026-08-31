@@ -1,0 +1,1 @@
+SELECT * FROM spring_ai.spring_ai_chat_memory;
