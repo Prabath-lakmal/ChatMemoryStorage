@@ -14,7 +14,7 @@ spring:
 
 #  DB config
   datasource:
-    url: jdbc:mysql://localhost:3306/ai_chat_memory
+    url: jdbc:mysql://localhost:3306/spring_ai
     username: root
     password: root
 
